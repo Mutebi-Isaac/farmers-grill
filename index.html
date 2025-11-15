@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Framers Grill — Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff8f2;
+      color: #333;
+    }
+
+    header {
+      background: #b33a2f;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('image3.jpeg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 4px #000;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+    .section {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    .btn {
+      display: inline-block;
+      background: #b33a2f;
+      color: white;
+      padding: 0.6rem 1rem;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 1rem;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+     <a href="/" class="brand">
+        <img src="data:image/png;base64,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" alt="Framers Grill logo" class="logo" align="left" width="150px" height="110px"/>
+      </a>
+    <h1>Farmers Grill</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Grill. Gather. Enjoy.</h1>
+  </section>
+
+  <section class="section">
+    <h2>Welcome to Framers Grill</h2>
+    <p>We serve flame-grilled meals made with love and local ingredients. Whether you're craving juicy steaks, spicy wings, or fresh vegetarian options, Framers Grill is your go-to spot in town.</p>
+    <a href="menu.html" class="btn">Explore Our Menu</a>
+  </section>
+
+  <footer>
+    <p>📍 Najjera, Kampala | ☎ +256 740136350<br>
+        (Along Najjera-kira Road)<br> <u>opposite:</u> <b>Chridrens Hosiptal</b>
+    </p>
+    <p>&copy; 2025 Farmers Grill</p>
+  </footer>
+</body>
+</html>
